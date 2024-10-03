@@ -24,3 +24,7 @@
 * Seejärel valisime võtmesõnaks luuletused.
 * Katsetasime erinevaid AI'sid.
 * https://docs.google.com/document/d/1fQe-IGGqdGgXPv9JnOhPaWmKDCUE8dnWT9rL3zFExNU/edit#heading=h.afbzpjvdb645
+
+
+# 03.10
+
