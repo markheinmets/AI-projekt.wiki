@@ -11,3 +11,9 @@
 * Sörel Haller , TA-24
 * Eleri Kupits , TA-24
 
+## Machine learning, kasutasime:
+* https://gamma.app
+* https://gemini.google.com/
+* https://chatgpt.com/
+* https://copilot.microsoft.com/
+
