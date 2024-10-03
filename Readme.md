@@ -40,52 +40,52 @@
 
 # 04.10
 ## Tagasiside
-* Jürgen-Mark Heinmets🚀
+### * Jürgen-Mark Heinmets🚀
 1. Mida tegin:
 2. Mida õppisin:
 3. Mida projektist arvan:
 
-* Katrin Ansper🪇
+### * Katrin Ansper🪇
 1. Mida tegin:
 2. Mida õppisin:
 3. Mida projektist arvan:
 
-* Robin Pruunlep✈️
+### * Robin Pruunlep✈️
 1. Mida tegin:
 2. Mida õppisin:
 3. Mida projektist arvan:
 
-* Kevin Kangur🚁
+### * Kevin Kangur🚁
 1. Mida tegin:
 2. Mida õppisin:
 3. Mida projektist arvan:
 
-* Kätlin Epelbaum🛸
+### * Kätlin Epelbaum🛸
 1. Mida tegin:
 2. Mida õppisin:
 3. Mida projektist arvan:
 
-* Silver Reinart💸
+### * Silver Reinart💸
 1. Mida tegin:
 2. Mida õppisin:
 3. Mida projektist arvan:
 
-* Oliver Põder🪂
+### * Oliver Põder🪂
 1. Mida tegin:
 2. Mida õppisin:
 3. Mida projektist arvan:
 
-* Sander Armus🪚
+### * Sander Armus🪚
 1. Mida tegin:
 2. Mida õppisin:
 3. Mida projektist arvan:
 
-* Sörel Haller🏍️
+### * Sörel Haller🏍️
 1. Mida tegin:
 2. Mida õppisin:
 3. Mida projektist arvan:
 
-* Eleri Kupits💣
+### * Eleri Kupits💣
 1. Mida tegin:
 2. Mida õppisin:
 3. Mida projektist arvan:
