@@ -32,7 +32,6 @@
 * Lasime AI'l teha tegevuskava
 * Jagasime ülesanded
 * Valisime mida kasutame
-* Paigaldasime Tailwindi kellel polnud
 * Tegime erinevaid logosid (nii ise kui AI'ga)
 * Lõime esialgse frontendi AI'ga
 * Sealt edasi kirjutasime backendi (next.js(react), javascript, node.js)
@@ -47,8 +46,8 @@
 
 ### * Katrin Ansper🪇
 1. Mida tegin:
-2. Mida õppisin:
-3. Mida projektist arvan:
+2. Mida õppisin: gamma.app, EKI kõnesüntesaator
+3. Mida projektist arvan: 
 
 ### * Robin Pruunlep✈️
 1. Mida tegin:
