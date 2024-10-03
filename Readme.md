@@ -30,9 +30,12 @@
 ## Projekt: Custom File Sharing Platform
 * Lasime AI'l teha tegevuskava
 * Jagasime ülesanded
-* Valisime mida kasutame (
+* Valisime mida kasutame
 * Paigaldasime Tailwindi kellel polnud
 * Tegime erinevaid logosid (nii ise kui AI'ga)
+* Lõime esialgse frontendi AIga
+* Sealt edasi kirjutasime backendi
+* Seejärel täiendasime frontendi
 
 # 04.10
 ## Tagasiside
