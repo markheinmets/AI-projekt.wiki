@@ -30,7 +30,40 @@
 ## Projekt: Custom File Sharing Platform
 * Lasime AI'l teha tegevuskava
 * Jagasime ülesanded
-* Valisime mida kasutame
+* Valisime mida kasutame (
 * Paigaldasime Tailwindi kellel polnud
 * Tegime erinevaid logosid (nii ise kui AI'ga)
+
+# 04.10
+## Tagasiside
+* Jürgen-Mark Heinmets
+1. Mida tegin:
+2. Mida õppisin:
+* Katrin Ansper
+1. Mida tegin:
+2. Mida õppisin:
+* Robin Pruunlep
+1. Mida tegin:
+2. Mida õppisin:
+* Kevin Kangur
+1. Mida tegin:
+2. Mida õppisin:
+* Kätlin Epelbaum
+1. Mida tegin:
+2. Mida õppisin:
+* Silver Reinart
+1. Mida tegin:
+2. Mida õppisin:
+* Oliver Põder
+1. Mida tegin:
+2. Mida õppisin:
+* Sander Armus
+1. Mida tegin:
+2. Mida õppisin:
+* Sörel Haller
+1. Mida tegin:
+2. Mida õppisin:
+* Eleri Kupits
+1. Mida tegin:
+2. Mida õppisin:
 
