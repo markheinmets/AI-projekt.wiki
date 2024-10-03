@@ -29,7 +29,6 @@
 # 03.10
 ## Projekt: Custom File Sharing Platform
 * Lasime AI'l teha tegevuskava
-* See ikkagi ei sobinud
 * Jagasime ülesanded
 * Valisime mida kasutame
 * Paigaldasime Tailwindi kellel polnud
