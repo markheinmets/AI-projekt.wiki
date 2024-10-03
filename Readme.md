@@ -35,8 +35,8 @@
 * Paigaldasime Tailwindi kellel polnud
 * Tegime erinevaid logosid (nii ise kui AI'ga)
 * Lõime esialgse frontendi AI'ga
-* Sealt edasi kirjutasime backendi
-* Seejärel täiendasime frontendi
+* Sealt edasi kirjutasime backendi (next.js(react), javascript, node.js)
+* Seejärel täiendasime frontendi (html, css)
 
 # 04.10
 ## Tagasiside
