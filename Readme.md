@@ -17,5 +17,5 @@
 * https://chatgpt.com/
 * https://copilot.microsoft.com/
 * EKI kõnesüntesaator
-* https://itmajakas.slack.com/archives/C07Q0TGA69Y/p1727864064949909
+* Beautiful presentation: https://itmajakas.slack.com/archives/C07Q0TGA69Y/p1727864064949909
 
