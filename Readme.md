@@ -28,6 +28,7 @@
 
 # 03.10
 ## Projekt: Custom File Sharing Platform
+* Võtsime https://wetransfer.com/ eeskujuks
 * Lasime AI'l teha tegevuskava
 * Jagasime ülesanded
 * Valisime mida kasutame
