@@ -19,3 +19,8 @@
 * EKI kõnesüntesaator
 * Beautiful presentation: https://itmajakas.slack.com/archives/C07Q0TGA69Y/p1727864064949909
 
+## Autoriõigused
+* Otsisime üldiselt infot.
+* Seejärel valisime võtmesõnaks luuletused.
+* Katsetasime erinevaid AI'sid.
+* https://docs.google.com/document/d/1fQe-IGGqdGgXPv9JnOhPaWmKDCUE8dnWT9rL3zFExNU/edit#heading=h.afbzpjvdb645
