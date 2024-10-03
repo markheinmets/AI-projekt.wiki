@@ -43,31 +43,50 @@
 * Jürgen-Mark Heinmets
 1. Mida tegin:
 2. Mida õppisin:
+3. Mida projektist arvan:
+
 * Katrin Ansper
 1. Mida tegin:
 2. Mida õppisin:
+3. Mida projektist arvan:
+
 * Robin Pruunlep
 1. Mida tegin:
 2. Mida õppisin:
+3. Mida projektist arvan:
+
 * Kevin Kangur
 1. Mida tegin:
 2. Mida õppisin:
+3. Mida projektist arvan:
+
 * Kätlin Epelbaum
 1. Mida tegin:
 2. Mida õppisin:
+3. Mida projektist arvan:
+
 * Silver Reinart
 1. Mida tegin:
 2. Mida õppisin:
+3. Mida projektist arvan:
+
 * Oliver Põder
 1. Mida tegin:
 2. Mida õppisin:
+3. Mida projektist arvan:
+
 * Sander Armus
 1. Mida tegin:
 2. Mida õppisin:
+3. Mida projektist arvan:
+
 * Sörel Haller
 1. Mida tegin:
 2. Mida õppisin:
+3. Mida projektist arvan:
+
 * Eleri Kupits
 1. Mida tegin:
 2. Mida õppisin:
+3. Mida projektist arvan:
 
