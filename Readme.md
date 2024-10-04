@@ -35,7 +35,9 @@
 * Tegime erinevaid logosid (nii ise kui AI'ga)
 * Lõime esialgse frontendi AI'ga
 * Sealt edasi kirjutasime backendi (next.js(react), javascript, node.js)
-* Seejärel täiendasime frontendi (html, css) https://itmajakas.slack.com/files/U05S19E2GMT/F07R1CWKFA4/chatgpt.docx
+* Seejärel täiendasime frontendi (html, css) 
+[ChatGPT.docx](https://github.com/user-attachments/files/17254182/ChatGPT.docx)
+
 
 # 04.10
 ## Tagasiside
