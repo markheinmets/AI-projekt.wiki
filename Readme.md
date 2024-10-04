@@ -61,8 +61,8 @@
 2. Mida õppisin: Kuidas küsida ChatGPT-lt küsimusi paremini
 
 ### * Silver Reinart💸
-1. Mida tegin:
-2. Mida õppisin:
+1. Mida tegin: Nõuandja, assistent, testisin projekti, Vercel
+2. Mida õppisin: Typescript
 
 ### * Oliver Põder🪂
 1. Mida tegin: Analüüsisin kuidas Blackbox Ai ise teeks seda projecti. Front-end Tailwind.
