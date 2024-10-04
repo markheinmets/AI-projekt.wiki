@@ -39,7 +39,7 @@
 * Seejärel täiendasime frontendi (html, css) [ChatGPT.docx](https://github.com/user-attachments/files/17254182/ChatGPT.docx)
 * Parandused
 * Lisasime Kommentaarid
-* Verceli link: https://file-taxi.vercel.app/
+* Verceli link: https://filetaxi.vercel.app/
 
 
 # 04.10
