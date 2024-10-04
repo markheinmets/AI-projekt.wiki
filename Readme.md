@@ -56,10 +56,6 @@
 1. Mida tegin:
 2. Mida õppisin:
 
-### * Kevin Kangur🚁
-1. Mida tegin:
-2. Mida õppisin:
-
 ### * Kätlin Epelbaum🛸
 1. Mida tegin: Front-end kasutades Tailwind CSS-i
 2. Mida õppisin: Kuidas küsida ChatGPT-lt küsimusi paremini
