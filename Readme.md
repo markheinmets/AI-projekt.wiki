@@ -46,7 +46,7 @@
 2. Mida õppisin:
 
 ### * Katrin Ansper🪇
-1. Mida tegin:
+1. Mida tegin: Kordinaator
 2. Mida õppisin: gamma.app, EKI kõnesüntesaator
 
 ### * Robin Pruunlep✈️
