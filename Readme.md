@@ -53,8 +53,8 @@
 2. Mida õppisin: gamma.app, EKI kõnesüntesaator
 
 ### * Robin Pruunlep✈️
-1. Mida tegin: 
-2. Mida õppisin:
+1. Mida tegin: Koodi
+2. Mida õppisin: Zip file koodi läbi salvestama
 
 ### * Kätlin Epelbaum🛸
 1. Mida tegin: Front-end kasutades Tailwind CSS-i
