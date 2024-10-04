@@ -44,8 +44,8 @@
 # 04.10
 ## Tagasiside
 ### * Jürgen-Mark Heinmets🚀
-1. Mida tegin:
-2. Mida õppisin:
+1. Mida tegin: aitasin grupi liikmeid, kui neil abi oli taris. kordineerisin tiimi tööd enam vähem 
+2. Mida õppisin: ai kasutamist, gitiga tööd, tiimiga töötamist. 
 
 ### * Katrin Ansper🪇
 1. Mida tegin: Kordinaator
