@@ -60,23 +60,23 @@
 2. Mida õppisin:
 
 ### * Kätlin Epelbaum🛸
-1. Mida tegin:
-2. Mida õppisin:
+1. Mida tegin: Front-end kasutades Tailwind CSS-i
+2. Mida õppisin: Kuidas küsida ChatGPT-lt küsimusi paremini
 
 ### * Silver Reinart💸
 1. Mida tegin:
 2. Mida õppisin:
 
 ### * Oliver Põder🪂
-1. Mida tegin:
-2. Mida õppisin:
+1. Mida tegin: Analüüsisin kuidas Blackbox Ai ise teeks seda projecti. Front-end Tailwind.
+2. Mida õppisin: Kuidas Ai paremini töötab ja tiimi töö.
 
 ### * Sander Armus🪚
 1. Mida tegin:
 2. Mida õppisin:
 
 ### * Sörel Haller🏍️
-1. Mida tegin: Frontend disain
+1. Mida tegin: Front-end disain
 2. Mida õppisin: chatgpt.com, veebilehe loomine
 
 ### * Eleri Kupits💣
