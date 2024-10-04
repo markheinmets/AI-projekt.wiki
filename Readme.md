@@ -76,8 +76,8 @@
 2. Mida õppisin:
 
 ### * Sörel Haller🏍️
-1. Mida tegin:
-2. Mida õppisin:
+1. Mida tegin: Frontend disain
+2. Mida õppisin: chatgpt.com, veebilehe loomine
 
 ### * Eleri Kupits💣
 1. Mida tegin:
