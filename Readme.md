@@ -80,6 +80,6 @@
 2. Mida õppisin: chatgpt.com, veebilehe loomine
 
 ### * Eleri Kupits💣
-1. Mida tegin:
-2. Mida õppisin:
+1. Mida tegin: genereerisin lehele logo
+2. Mida õppisin: githubi kasutamine, AI kasutamine, tiimisuhtlus
 
