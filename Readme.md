@@ -72,8 +72,8 @@
 2. Mida õppisin: Kuidas Ai paremini töötab ja tiimi töö.
 
 ### * Sander Armus🪚
-1. Mida tegin:
-2. Mida õppisin:
+1. Mida tegin: Osalesin arutelus. Testisin programmi.
+2. Mida õppisin: Õppisin ja harjutasin githubi kasutama. 
 
 ### * Sörel Haller🏍️
 1. Mida tegin: Front-end disain
