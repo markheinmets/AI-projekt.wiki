@@ -35,7 +35,7 @@
 * Lasime AI'l äpi nime genereerida
 * Sellest lähtuvalt kujundasime logo
 * Lõime esialgse frontendi AI'ga
-* Sealt edasi kirjutasime backendi (next.js(react), javascript, node.js)
+* Sealt edasi kirjutasime backendi (next.js(react), javascript, node.js) (chatgpt: kuidas salvestada faile public folderisse, väikeste bug'ide lahendamisteks)
 * Seejärel täiendasime frontendi (html, css) [ChatGPT.docx](https://github.com/user-attachments/files/17254182/ChatGPT.docx)
 * Parandused
 * Lisasime Kommentaarid
@@ -53,7 +53,7 @@
 2. Mida õppisin: gamma.app, EKI kõnesüntesaator
 
 ### * Robin Pruunlep✈️
-1. Mida tegin:
+1. Mida tegin: 
 2. Mida õppisin:
 
 ### * Kätlin Epelbaum🛸
