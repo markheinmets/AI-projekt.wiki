@@ -35,57 +35,47 @@
 * Tegime erinevaid logosid (nii ise kui AI'ga)
 * Lõime esialgse frontendi AI'ga
 * Sealt edasi kirjutasime backendi (next.js(react), javascript, node.js)
-* Seejärel täiendasime frontendi (html, css)
+* Seejärel täiendasime frontendi (html, css) https://itmajakas.slack.com/files/U05S19E2GMT/F07R1CWKFA4/chatgpt.docx
 
 # 04.10
 ## Tagasiside
 ### * Jürgen-Mark Heinmets🚀
 1. Mida tegin:
 2. Mida õppisin:
-3. Mida projektist arvan:
 
 ### * Katrin Ansper🪇
 1. Mida tegin:
 2. Mida õppisin: gamma.app, EKI kõnesüntesaator
-3. Mida projektist arvan: 
 
 ### * Robin Pruunlep✈️
 1. Mida tegin:
 2. Mida õppisin:
-3. Mida projektist arvan:
 
 ### * Kevin Kangur🚁
 1. Mida tegin:
 2. Mida õppisin:
-3. Mida projektist arvan:
 
 ### * Kätlin Epelbaum🛸
 1. Mida tegin:
 2. Mida õppisin:
-3. Mida projektist arvan:
 
 ### * Silver Reinart💸
 1. Mida tegin:
 2. Mida õppisin:
-3. Mida projektist arvan:
 
 ### * Oliver Põder🪂
 1. Mida tegin:
 2. Mida õppisin:
-3. Mida projektist arvan:
 
 ### * Sander Armus🪚
 1. Mida tegin:
 2. Mida õppisin:
-3. Mida projektist arvan:
 
 ### * Sörel Haller🏍️
 1. Mida tegin:
 2. Mida õppisin:
-3. Mida projektist arvan:
 
 ### * Eleri Kupits💣
 1. Mida tegin:
 2. Mida õppisin:
-3. Mida projektist arvan:
 
