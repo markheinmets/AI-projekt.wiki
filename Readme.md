@@ -32,11 +32,13 @@
 * Lasime AI'l teha tegevuskava
 * Jagasime ülesanded
 * Valisime mida kasutame
-* Tegime erinevaid logosid (nii ise kui AI'ga)
+* Lasime AI'l äpi nime genereerida
+* Sellest lähtuvalt kujundasime logo
 * Lõime esialgse frontendi AI'ga
 * Sealt edasi kirjutasime backendi (next.js(react), javascript, node.js)
-* Seejärel täiendasime frontendi (html, css) 
-[ChatGPT.docx](https://github.com/user-attachments/files/17254182/ChatGPT.docx)
+* Seejärel täiendasime frontendi (html, css) [ChatGPT.docx](https://github.com/user-attachments/files/17254182/ChatGPT.docx)
+* Parandused
+* Lisasime Kommentaarid
 
 
 # 04.10
